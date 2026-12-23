@@ -31,15 +31,15 @@
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <img width="100%" alt="Picture 1" src="https://placehold.co/400x400/023E8A/FFFFFF/png?text=Picture+1" />
+      <img width="100%" alt="Picture 1" src="cer1.png" />
       <br /><sub>[Caption 1]</sub>
     </td>
     <td align="center" width="33%">
-      <img width="100%" alt="Picture 2" src="https://placehold.co/400x400/0077B6/FFFFFF/png?text=Picture+2" />
+      <img width="100%" alt="Picture 2" src="cer2.png" />
       <br /><sub>[Caption 2]</sub>
     </td>
     <td align="center" width="33%">
-      <img width="100%" alt="Picture 3" src="https://placehold.co/400x400/0096C7/FFFFFF/png?text=Picture+3" />
+      <img width="100%" alt="Picture 3" src="cer3jpg" />
       <br /><sub>[Caption 3]</sub>
     </td>
   </tr>
