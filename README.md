@@ -50,4 +50,4 @@
 
 </div>
 
-<img width="100%" alt="Ocean wave footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:023E8A,50:0096C7,100:90E0EF&height=120&section=footer" />
+<img width="100%" alt="Moving ocean waves" src="ocean-footer.svg" />
