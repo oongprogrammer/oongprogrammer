@@ -31,15 +31,15 @@
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <img width="100%" alt="Picture 1" src="cer1.png" />
+      <img width="100%" alt="Picture 1" src="cer1.PNG" />
       <br /><sub>[Caption 1]</sub>
     </td>
     <td align="center" width="33%">
-      <img width="100%" alt="Picture 2" src="cer2.png" />
+      <img width="100%" alt="Picture 2" src="cer2.PNG" />
       <br /><sub>[Caption 2]</sub>
     </td>
     <td align="center" width="33%">
-      <img width="100%" alt="Picture 3" src="cer3jpg" />
+      <img width="100%" alt="Picture 3" src="cer3.jpg" />
       <br /><sub>[Caption 3]</sub>
     </td>
   </tr>
