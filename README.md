@@ -10,13 +10,11 @@
 
 ## 🌊 About me
 
-[Write 2 or 3 sentences about yourself here.]
-
-- 🐚 **Studying at:** [Your school]
-- 📍 **Based in:** [City, Country]
-- 🐠 **Currently learning:** [Skill or language]
-- 🐙 **Looking to collaborate on:** [Type of project]
-- 🐳 **Fun fact:** [Something fun]
+- 🐚 **Studying at:** krabi technical college
+- 📍 **Based in:** Krabi, Thai
+- 🐠 **Currently learning:** Coding,Designing,Music
+- 🐙 **Looking to collaborate on:** None
+- 🐳 **Fun fact:** I like pierce the veil
 
 ## ⚓ Skills and tools
 
@@ -45,12 +43,6 @@
   </tr>
 </table>
 
-## 🚢 Projects
-
-| Project | What it does | Link |
-| --- | --- | --- |
-| [Project name] | [Short description] | [URL] |
-| [Project name] | [Short description] | [URL] |
 
 ## 📬 Contact
 
