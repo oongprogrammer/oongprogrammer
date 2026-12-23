@@ -1,12 +1,6 @@
 <!-- Replace everything in [SQUARE BRACKETS] with your own info. -->
+<img width="100%" alt="Animated ocean banner" src="ocean-banner-moving-waves.svg" />
 
-<img width="100%" alt="Ocean wave header" src="https://capsule-render.vercel.app/api?type=waving&color=0:023E8A,50:0096C7,100:90E0EF&height=200&section=header&text=Hi,%20I'm%20Oong%20oong&fontColor=FFFFFF&fontSize=45&fontAlignY=36" />
-
-<div align="center">
-
-<img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=0096C7&center=true&vCenter=true&width=500&lines=%5BYour+title+here%5D;%5BSomething+you+love+doing%5D;Diving+into+code" />
-
-</div>
 
 ## 🌊 About me
 
